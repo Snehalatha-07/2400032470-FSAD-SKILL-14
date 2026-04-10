@@ -1,0 +1,15 @@
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# Backend
+backend/target/
+backend/*.log
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
